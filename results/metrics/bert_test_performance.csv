@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,BERT_Model,Embedding_Dimension,Max_Sequence_Length,Classifier_Training_Time_Seconds,Test_Embedding_Time_Seconds,Classifier_Prediction_Time_Seconds,End_to_End_Inference_Time_Seconds,End_to_End_Inference_ms
+BERT + Logistic Regression,0.87264,0.874798841326038,0.86976,0.8722721437740694,0.9461611520000001,bert-base-uncased,768,256,10.745618104934692,123.89591026306152,0.12528538703918457,124.02119565010071,4.960847826004028

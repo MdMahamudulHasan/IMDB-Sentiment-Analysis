@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Word2Vec_Training_Time_Seconds,Embedding_Generation_Time_Seconds,Classifier_Training_Time_Seconds,Prediction_Time_Seconds,Average_Inference_ms,End_to_End_Inference_Time_Seconds,End_to_End_Inference_ms
+Word2Vec + Logistic Regression,0.84476,0.849485037709837,0.838,0.8437034352221014,0.9222926015999999,764.5185778141022,19.137751817703247,0.21843886375427246,0.01651597023010254,0.0006606388092041015,9.741310596466064,0.38965242385864257

@@ -1,0 +1,26 @@
+STAGE 07 - COMPARATIVE MODEL EVALUATION
+=================================================================
+
+1. MODEL PERFORMANCE
+
+TF-IDF: Accuracy=0.9033, Precision=0.9033, Recall=0.9032, F1=0.9033, ROC-AUC=0.9660
+
+Word2Vec: Accuracy=0.8448, Precision=0.8495, Recall=0.8380, F1=0.8437, ROC-AUC=0.9223
+
+BERT: Accuracy=0.8726, Precision=0.8748, Recall=0.8698, F1=0.8723, ROC-AUC=0.9462
+
+2. HIGHEST COMPOSITE SCORE: TF-IDF
+
+3. BEST MODEL BY INDIVIDUAL METRIC
+Accuracy: TF-IDF
+Precision: TF-IDF
+Recall: TF-IDF
+F1_Score: TF-IDF
+ROC_AUC: TF-IDF
+
+4. STATISTICAL COMPARISONS
+TF-IDF vs Word2Vec: adjusted p=0.000000, significant=True
+TF-IDF vs BERT: adjusted p=0.000000, significant=True
+Word2Vec vs BERT: adjusted p=0.000000, significant=True
+
+Interpretation: Results are based on the selected frozen-feature pipelines and the same official test set. Runtime measurements have different measurement boundaries.

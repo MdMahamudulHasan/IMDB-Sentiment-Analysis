@@ -1,0 +1,4 @@
+Model,True_Negatives,False_Positives,False_Negatives,True_Positives,Total_Errors,Error_Rate
+TF-IDF,11292,1208,1210,11290,2418,0.09672
+Word2Vec,10644,1856,2025,10475,3881,0.15524
+BERT,10944,1556,1628,10872,3184,0.12736

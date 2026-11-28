@@ -1,0 +1,16 @@
+Metric,Value
+Total Reviews,50000.0
+Training Reviews,25000.0
+Testing Reviews,25000.0
+Positive Reviews (Train),12500.0
+Negative Reviews (Train),12500.0
+Positive Reviews (Test),12500.0
+Negative Reviews (Test),12500.0
+Average Training Review Length,233.79
+Median Training Review Length,174.0
+Maximum Training Review Length,2470.0
+Minimum Training Review Length,10.0
+Duplicate Training Reviews,96.0
+Duplicate Testing Reviews,199.0
+Cross-Split Duplicate Reviews,123.0
+Conflicting Cross-Split Labels,0.0

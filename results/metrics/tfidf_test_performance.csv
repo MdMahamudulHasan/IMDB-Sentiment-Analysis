@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Training_Time_Seconds,Prediction_Time_Seconds,Average_Inference_ms
+TF-IDF + Logistic Regression,0.90328,0.9033445351256201,0.9032,0.9032722617809424,0.9659685568,104.69966053962708,0.11800098419189453,0.004720039367675781

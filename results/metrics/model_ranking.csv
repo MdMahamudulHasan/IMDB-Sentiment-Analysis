@@ -1,0 +1,4 @@
+Model,Accuracy_Rank,Precision_Rank,Recall_Rank,F1_Score_Rank,ROC_AUC_Rank
+TF-IDF,1,1,1,1,1
+Word2Vec,3,3,3,3,3
+BERT,2,2,2,2,2

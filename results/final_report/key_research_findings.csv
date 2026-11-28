@@ -1,0 +1,9 @@
+Finding_No,Research_Finding
+1,"The highest F1-score was achieved by TF-IDF (0.9033), indicating the strongest balance between precision and recall among the evaluated models."
+2,The highest accuracy was achieved by TF-IDF (0.9033).
+3,The highest precision was achieved by TF-IDF (0.9033).
+4,The highest recall was achieved by TF-IDF (0.9032).
+5,"The highest ROC-AUC was achieved by TF-IDF (0.9660), representing the strongest ranking performance across the evaluated models."
+6,The difference between the highest and lowest F1-scores was 0.0596 (5.96 percentage points).
+7,"Pairwise McNemar test results are available. Statistical significance should be interpreted using adjusted p-values where provided, rather than performance differences alone."
+8,"The dataset exploration identified 123 exact duplicate reviews across the official training and testing partitions, with zero conflicting labels among those duplicates. This overlap may make test performance optimistic and limits the independence of the final evaluation."

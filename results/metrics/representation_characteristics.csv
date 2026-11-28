@@ -1,0 +1,4 @@
+Model,Representation,Feature_Dimension,Context_Awareness,Word_Order,Pretrained
+TF-IDF,Sparse statistical features,"Up to 50,000",No contextual encoding,Partial via n-grams,No
+Word2Vec,Dense word embeddings,100,Static word vectors,Lost in mean pooling,No
+BERT,Contextualized embeddings,768,Contextual,Encoded by transformer,Yes
